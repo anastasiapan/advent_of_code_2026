@@ -1,8 +1,11 @@
-import math 
+import os
+import math
+
+INPUTS_PATH = os.environ["INPUTS_PATH"]
 
 input = []
 
-with open("input.txt") as f:
+with open(INPUTS_PATH + "/input_1.txt") as f:
     data_str = f.read().splitlines()
     data = [float(d) for d in data_str]
 

@@ -1,6 +1,8 @@
 # Advent of code 2026 🎄🦌🎁⛄
 
-My solutions for this year's advnet of code
+My solutions for this year's advnet of 
+
+https://adventofcode.com/2026
 
 This is traditional hand written code
 
