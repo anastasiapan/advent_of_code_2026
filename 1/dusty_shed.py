@@ -17,6 +17,13 @@ sorted_dict = dict(
     sorted(counters_dict.items(), reverse=True, key=lambda item: item[1])
 )
 most_common_nums = list(sorted_dict.keys())[0:3]
+print("Most common numbers")
 print(most_common_nums)
 result = math.prod(most_common_nums)
+print(result)
+
+print("Least common numbers")
+least_common_nums = list(sorted_dict.keys())[-3:]
+print(least_common_nums)
+result = math.prod(least_common_nums)
 print(result)
