@@ -1,5 +1,4 @@
 import os
-import math
 import numpy as np
 
 INPUTS_PATH = os.environ["INPUTS_PATH"]
