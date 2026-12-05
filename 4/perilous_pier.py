@@ -1,16 +1,19 @@
 import os
 from copy import deepcopy
 
-INPUTS_PATH = (
-    "/home/anastasia/personal/advent_of_code_2026/inputs"  # os.environ["INPUTS_PATH"]
-)
+INPUTS_PATH =  os.environ["INPUTS_PATH"]
 
 input = []
 
+combine_in_one_barcode = True
 with open(INPUTS_PATH + "/input_4.txt") as f:
     data = f.read().splitlines()
 
+if combine_in_one_barcode:
+    data = ["".join(data)]
+
 wild_card = "?"
+
 
 def smallest_sequence(barcode: str) -> int:
     letters = []
@@ -21,8 +24,8 @@ def smallest_sequence(barcode: str) -> int:
     min_num_letters = max(1, len(set(barcode) - {wild_card}))
     while True:
         is_length_invalid = False
-        attempting_slots = {} 
-        for position, letter in letters: 
+        attempting_slots = {}
+        for position, letter in letters:
             slot = position % min_num_letters
             if slot in attempting_slots and attempting_slots[slot] != letter:
                 is_length_invalid = True
